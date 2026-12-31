@@ -1,936 +1,405 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Nicholas Otieno — Full Stack Software Engineer specializing in Flutter mobile apps, backend APIs, and enterprise system modernization."
-    />
-    <title>Nicholas Otieno — Full Stack Software Engineer</title>
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
-    <!-- Stylesheet -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nicholas Otieno, full stack software engineer</title>
+    <meta name="description" content="Nicholas Otieno is a full stack software engineer building Flutter mobile apps, .NET backends and REST APIs for fintech, insurance, education and property." />
+    <link rel="canonical" href="https://crucialjun.github.io/" />
+    <meta name="theme-color" content="#c86428" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://crucialjun.github.io/" />
+    <meta property="og:title" content="Nicholas Otieno, full stack software engineer" />
+    <meta property="og:description" content="Nicholas Otieno is a full stack software engineer building Flutter mobile apps, .NET backends and REST APIs for fintech, insurance, education and property." />
+    <meta property="og:image" content="https://crucialjun.github.io/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Portrait of Nicholas Otieno on an orange background" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="css/styles.css" />
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <!-- Anti-FOUC: apply saved theme before first paint -->
     <script>
-      ;(function () {
-        var t = localStorage.getItem("theme")
-        if (t === "light" || t === "dark") {
-          document.documentElement.setAttribute("data-theme", t)
-        }
-      })()
+      // Apply a saved theme before first paint
+      try {
+        const t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nicholas Otieno",
+        "url": "https://crucialjun.github.io/",
+        "image": "https://crucialjun.github.io/assets/img/portrait-832.jpg",
+        "jobTitle": "Full Stack Software Engineer",
+        "worksFor": { "@type": "Organization", "name": "Pensoft Systems Limited" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Nairobi" },
+        "knowsAbout": ["Flutter", ".NET", "REST APIs", "Kotlin", "SQL Server", "Clean Architecture"],
+        "sameAs": [
+          "https://github.com/Crucialjun",
+          "https://www.linkedin.com/in/nich-otieno/",
+          "https://stackoverflow.com/users/8720836/crucialjun"
+        ]
+      }
     </script>
   </head>
   <body>
-    <!-- Navigation -->
-    <nav id="navbar">
-      <div class="nav-container">
-        <a href="/" class="nav-logo">
-          <span class="logo-bracket">&lt;</span>Nicholas<span
-            class="logo-bracket"
-            >/&gt;</span
-          >
-        </a>
-        <button
-          class="nav-toggle"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          <span></span><span></span><span></span>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="bar">
+      <div class="wrap">
+        <a class="name" href="#top">Nicholas Otieno</a>
+        <nav aria-label="Main">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme" id="theme-toggle" type="button" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <g class="i-system"><circle cx="12" cy="12" r="8.5" /><path class="fill" d="M12 3.5a8.5 8.5 0 0 1 0 17z" /></g>
+            <g class="i-light"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" /></g>
+            <g class="i-dark"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" /></g>
+          </svg>
         </button>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li>
-            <a
-              href="https://github.com/Crucialjun"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="nav-github"
-            >
-              <i class="fa-brands fa-github"></i> GitHub
-            </a>
-          </li>
-          <li>
-            <button
-              class="theme-toggle"
-              id="theme-toggle"
-              aria-label="Switch to light mode"
-              title="Toggle color mode"
-            >
-              <i class="fa-solid fa-circle-half-stroke"></i>
-            </button>
-          </li>
-        </ul>
       </div>
-    </nav>
-
-    <main>
-      <!-- ── HERO ─────────────────────────────────────────── -->
-      <section id="hero">
-        <canvas id="hero-particles" aria-hidden="true"></canvas>
-        <div class="hero-bg-grid"></div>
-        <div class="hero-container">
+    </header>
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
           <div class="hero-text">
-            <div class="hero-badge">
-              <span class="badge-dot"></span>
-              Available for new opportunities
-            </div>
-            <h1 class="hero-title">
-              Building Scalable<br />
-              <span class="gradient-text">Mobile &amp; Backend</span><br />
-              Systems
-            </h1>
-            <p class="hero-desc">
-              Full Stack Engineer specializing in Flutter mobile apps, backend
-              REST APIs, and enterprise system modernization. Currently at
-              <strong>Pensoft Systems Limited</strong>.
+            <h1>Nicholas Otieno builds mobile apps and the systems behind&nbsp;them</h1>
+            <p>
+              Full stack software engineer with over 8 years of experience in mobile apps and backend systems.
+              Currently at Pensoft Systems Limited, turning monolithic banking and insurance platforms into modular APIs.
             </p>
-            <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">View Projects</a>
-              <a href="#contact" class="btn btn-secondary">Contact Me</a>
-              <a
-                href="https://github.com/Crucialjun"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-ghost"
-              >
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-            </div>
-            <div class="hero-stack">
-              <span>Flutter</span>
-              <span class="dot">&middot;</span>
-              <span>.NET</span>
-              <span class="dot">&middot;</span>
-              <span>REST APIs</span>
-              <span class="dot">&middot;</span>
-              <span>Kotlin</span>
-              <span class="dot">&middot;</span>
-              <span>SQL Server</span>
-              <span class="dot">&middot;</span>
-              <span>Clean Architecture</span>
-            </div>
-          </div>
-          <div class="hero-photo">
-            <div class="hero-photo-frame">
-              <img
-                src="assets/img/profile.png"
-                alt="Nicholas Otieno — Full Stack Software Engineer"
-              />
-            </div>
+            <p class="actions">
+              <a class="button solid" href="#work">See the work</a>
+              <a class="button" href="#contact">Get in touch</a>
+            </p>
+            <p class="open">Available for new opportunities</p>
           </div>
         </div>
-        <div class="hero-scroll-hint">
-          <span>Scroll</span>
-          <i class="fa-solid fa-chevron-down"></i>
-        </div>
+        <picture class="portrait">
+              <source type="image/avif" srcset="assets/img/portrait-480.avif 480w, assets/img/portrait-832.avif 832w" sizes="(max-width: 800px) 100vw, 640px" />
+              <img src="assets/img/portrait-832.webp" srcset="assets/img/portrait-480.webp 480w, assets/img/portrait-832.webp 832w" sizes="(max-width: 800px) 100vw, 640px" width="832" height="1040" alt="Nicholas Otieno in round glasses, a black turtleneck and a dark blazer, looking up" fetchpriority="high" />
+            </picture>
       </section>
-
-      <!-- ── ABOUT ──────────────────────────────────────── -->
-      <section id="about" class="section">
-        <div class="section-container">
-          <div class="section-label">About</div>
-          <div class="about-grid">
-            <div class="about-text">
-              <h2 class="section-title">
-                Engineering systems that
-                <span class="gradient-text">scale</span> and endure
-              </h2>
-              <p>
-                I'm Nicholas Otieno, a Full Stack Software Engineer with over 8
-                years of experience building production-grade mobile
-                applications and backend systems. I work across the full
-                delivery stack — from designing clean mobile UX in Flutter to
-                architecting REST APIs and modernizing legacy enterprise
-                platforms.
-              </p>
-              <p>
-                At <strong>Pensoft Systems Limited</strong>, I lead efforts to
-                transform monolithic banking and insurance platforms into
-                modular, API-first architectures. I bridge the gap between
-                legacy .NET systems and modern mobile clients, integrating
-                OAuth2, JWT-based auth, biometrics, and AI-compatible tooling
-                where it adds real value.
-              </p>
-              <p>
-                I care about building systems that are maintainable, secure, and
-                fast — not just systems that ship.
-              </p>
-              <div class="about-links">
-                <a href="mailto:nich.otieno@gmail.com" class="about-link">
-                  <i class="fa-solid fa-envelope"></i> nich.otieno@gmail.com
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/nich-otieno/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="about-link"
-                >
-                  <i class="fa-brands fa-linkedin"></i> LinkedIn
-                </a>
-                <a
-                  href="https://stackoverflow.com/users/8720836/crucialjun"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="about-link"
-                >
-                  <i class="fa-brands fa-stack-overflow"></i> Stack Overflow
-                </a>
-              </div>
-            </div>
-            <div class="about-cards">
-              <div class="about-stat-card">
-                <div class="stat-number">8+</div>
-                <div class="stat-label">Years of experience</div>
-              </div>
-              <div class="about-stat-card">
-                <div class="stat-number">10+</div>
-                <div class="stat-label">Production apps shipped</div>
-              </div>
-              <div class="about-stat-card">
-                <div class="stat-number">3</div>
-                <div class="stat-label">Core domains</div>
-                <div class="stat-sub">Mobile · Backend · Enterprise</div>
-              </div>
-              <div class="about-focus-card">
-                <div class="focus-item">
-                  <i class="fa-solid fa-mobile-screen"></i>
-                  <span>Mobile Systems</span>
-                </div>
-                <div class="focus-item">
-                  <i class="fa-solid fa-plug"></i>
-                  <span>Backend API Architecture</span>
-                </div>
-                <div class="focus-item">
-                  <i class="fa-solid fa-building-columns"></i>
-                  <span>Enterprise Modernization</span>
-                </div>
-                <div class="focus-item">
-                  <i class="fa-solid fa-shield-halved"></i>
-                  <span>Fintech &amp; Insurance Platforms</span>
-                </div>
-              </div>
-            </div>
+      <div id="work">
+        <h2 class="sr">Selected work</h2>
+        <section class="case sternpay" id="sternpay" aria-labelledby="sternpay-title">
+          <div class="wrap">
+          <div class="case-text">
+            <h3 id="sternpay-title">SternPay</h3>
+            <p class="lead">Pounds and naira in one app, with rates set by the people trading.</p>
+            <dl>
+              <dt>Problem</dt>
+              <dd>Users needed a fast, secure way to manage digital payments and transfers across multiple currencies.</dd>
+              <dt>What it does</dt>
+              <dd>Direct conversion, peer-to-peer trades and transfers, with real-time transaction processing, a KYC verification flow and encrypted local storage.</dd>
+              <dt>Stack</dt>
+              <dd>Flutter, Dart, REST APIs, Clean Architecture</dd>
+            </dl>
+            <p class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.sternpay.app" target="_blank" rel="noopener">Google Play</a>
+              <a class="button" href="https://apps.apple.com/us/app/sternpay/id6621276086" target="_blank" rel="noopener">App Store</a></p>
           </div>
-        </div>
-      </section>
-
-      <!-- ── EXPERIENCE ─────────────────────────────────── -->
-      <section id="experience" class="section section-alt">
-        <div class="section-container">
-          <div class="section-label">Experience</div>
-          <h2 class="section-title">
-            Where I've <span class="gradient-text">worked</span>
-          </h2>
-          <div class="timeline">
-            <div class="timeline-item reveal">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content card">
-                <div class="timeline-header">
-                  <div>
-                    <h3>Software Engineer</h3>
-                    <span class="timeline-company"
-                      >Pensoft Systems Limited</span
-                    >
-                  </div>
-                  <span class="timeline-period">Current</span>
-                </div>
-                <div class="timeline-tags">
-                  <span class="tag">Flutter</span>
-                  <span class="tag">.NET</span>
-                  <span class="tag">REST APIs</span>
-                  <span class="tag">SQL Server</span>
-                  <span class="tag">OAuth2</span>
-                </div>
-                <ul class="timeline-bullets">
-                  <li>
-                    Build and maintain Flutter mobile applications for insurance
-                    and fintech platforms, serving enterprise clients across
-                    East Africa.
-                  </li>
-                  <li>
-                    Design and implement REST APIs consumed by mobile frontends,
-                    enforcing JWT + OAuth2 authentication and role-based access
-                    control.
-                  </li>
-                  <li>
-                    Modernize legacy banking and insurance systems written in
-                    .NET, migrating monolithic services into modular, API-driven
-                    architectures.
-                  </li>
-                  <li>
-                    Integrate systems with AI tooling using MCP-compatible
-                    architectures, enabling context-aware automation within
-                    enterprise workflows.
-                  </li>
-                  <li>
-                    Implement mobile security patterns: biometric
-                    authentication, certificate pinning, and secure local
-                    storage on iOS and Android.
-                  </li>
-                  <li>
-                    Lead CI/CD pipeline setup for mobile app delivery to both
-                    App Store and Google Play.
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="timeline-item reveal">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content card">
-                <div class="timeline-header">
-                  <div>
-                    <h3>Freelance Mobile Engineer</h3>
-                    <span class="timeline-company">Independent Clients</span>
-                  </div>
-                  <span class="timeline-period">2018 – Present</span>
-                </div>
-                <div class="timeline-tags">
-                  <span class="tag">Flutter</span>
-                  <span class="tag">Firebase</span>
-                  <span class="tag">Kotlin</span>
-                  <span class="tag">Node.js</span>
-                </div>
-                <ul class="timeline-bullets">
-                  <li>
-                    Delivered 10+ production cross-platform apps on Play Store
-                    and App Store across fintech, real estate, beauty, and
-                    gaming domains.
-                  </li>
-                  <li>
-                    Led end-to-end mobile delivery: requirements, architecture,
-                    implementation, deployment, and post-launch support.
-                  </li>
-                  <li>
-                    Built SternPay, FineFoods, Finelooks, Housinn, and
-                    Mini-Sports — all live in production.
-                  </li>
-                </ul>
-              </div>
-            </div>
+          <div class="screens">
+            <picture>
+              <source type="image/avif" srcset="assets/work/sternpay-1-360.avif 360w, assets/work/sternpay-1-720.avif 720w" sizes="(max-width: 700px) 60vw, 260px" />
+              <img src="assets/work/sternpay-1-720.webp" srcset="assets/work/sternpay-1-360.webp 360w, assets/work/sternpay-1-720.webp 720w" sizes="(max-width: 700px) 60vw, 260px" width="720" height="1280" alt="SternPay home screen with a naira wallet balance and shortcuts to add money, send and trade" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/sternpay-2-360.avif 360w, assets/work/sternpay-2-720.avif 720w" sizes="(max-width: 700px) 60vw, 260px" />
+              <img src="assets/work/sternpay-2-720.webp" srcset="assets/work/sternpay-2-360.webp 360w, assets/work/sternpay-2-720.webp 720w" sizes="(max-width: 700px) 60vw, 260px" width="720" height="1280" alt="SternPay peer-to-peer trade screen listing pound sellers and their rates" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/sternpay-3-360.avif 360w, assets/work/sternpay-3-720.avif 720w" sizes="(max-width: 700px) 60vw, 260px" />
+              <img src="assets/work/sternpay-3-720.webp" srcset="assets/work/sternpay-3-360.webp 360w, assets/work/sternpay-3-720.webp 720w" sizes="(max-width: 700px) 60vw, 260px" width="720" height="1280" alt="SternPay transaction success screen after a naira to pound trade" loading="lazy" decoding="async" />
+            </picture>
           </div>
-
-          <div class="education-grid">
-            <div class="section-label" style="margin-bottom: 1.5rem">
-              Education
+          </div>
+        </section>
+        <section class="case msomi" id="msomi" aria-labelledby="msomi-title">
+          <div class="wrap">
+          <div class="case-text">
+            <h3 id="msomi-title">Msomi</h3>
+            <p class="lead">A school management system built on one record for every learner.</p>
+            <dl>
+              <dt>Problem</dt>
+              <dd>Attendance, marks, fees and transport all concern the same learner, but schools often track them in separate places.</dd>
+              <dt>What it does</dt>
+              <dd>Admissions, attendance, grading, timetables, fees with M-Pesa, accounting, payroll, transport and parent engagement in one place. It works with CBC, KCSE, Cambridge, IB or a framework the school defines.</dd>
+            </dl>
+            <p class="actions"><a class="button" href="https://msomionline.com/" target="_blank" rel="noopener">Visit msomionline.com</a></p>
+          </div>
+          <div class="screens">
+            <picture>
+              <source type="image/avif" srcset="assets/work/msomi-record-480.avif 480w, assets/work/msomi-record-900.avif 900w" sizes="(max-width: 700px) 70vw, 340px" />
+              <img src="assets/work/msomi-record-900.webp" srcset="assets/work/msomi-record-480.webp 480w, assets/work/msomi-record-900.webp 900w" sizes="(max-width: 700px) 70vw, 340px" width="896" height="1350" alt="Msomi learner record showing attendance, a mathematics mark, fees, transport and term report, with sample data" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/msomi-register-480.avif 480w, assets/work/msomi-register-900.avif 900w" sizes="(max-width: 700px) 90vw, 460px" />
+              <img src="assets/work/msomi-register-900.webp" srcset="assets/work/msomi-register-480.webp 480w, assets/work/msomi-register-900.webp 900w" sizes="(max-width: 700px) 90vw, 460px" width="1252" height="804" alt="Msomi class register marking pupils present, late or absent, with sample data" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          </div>
+        </section>
+        <section class="case housinn" id="housinn" aria-labelledby="housinn-title">
+          <div class="wrap">
+          <div class="case-text">
+            <h3 id="housinn-title">Housinn</h3>
+            <p class="lead">Find a home in Nigeria on the map, then message the owner.</p>
+            <dl>
+              <dt>Problem</dt>
+              <dd>Property seekers lacked a curated, mobile-native way to discover rentals and sales.</dd>
+              <dt>What it does</dt>
+              <dd>Map-based search, advanced filters, property listing management and direct contact with owners and agents.</dd>
+              <dt>Stack</dt>
+              <dd>Flutter, Dart, Firebase, Google Maps</dd>
+            </dl>
+            <p class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.burune.housinn" target="_blank" rel="noopener">Google Play</a></p>
+            <figure class="quote">
+              <blockquote>Nicholas has been an exceptional asset to the Housinn project. His attention to detail, strong problem-solving skills, and commitment to delivering quality work played a key role in bringing the Housinn app to life. I would recommend.</blockquote>
+              <figcaption>
+                <img src="assets/img/colloid.webp" width="56" height="56" alt="" loading="lazy" />
+                <span><strong>Colloid</strong>Founder, Housinn</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="screens">
+            <picture>
+              <source type="image/avif" srcset="assets/work/housinn-1-360.avif 360w, assets/work/housinn-1-720.avif 720w" sizes="(max-width: 700px) 60vw, 260px" />
+              <img src="assets/work/housinn-1-720.webp" srcset="assets/work/housinn-1-360.webp 360w, assets/work/housinn-1-720.webp 720w" sizes="(max-width: 700px) 60vw, 260px" width="720" height="1280" alt="Housinn home screen with property search by location" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/housinn-2-360.avif 360w, assets/work/housinn-2-720.avif 720w" sizes="(max-width: 700px) 60vw, 260px" />
+              <img src="assets/work/housinn-2-720.webp" srcset="assets/work/housinn-2-360.webp 360w, assets/work/housinn-2-720.webp 720w" sizes="(max-width: 700px) 60vw, 260px" width="720" height="1280" alt="Housinn map with property pins and search results" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/housinn-3-360.avif 360w, assets/work/housinn-3-720.avif 720w" sizes="(max-width: 700px) 60vw, 260px" />
+              <img src="assets/work/housinn-3-720.webp" srcset="assets/work/housinn-3-360.webp 360w, assets/work/housinn-3-720.webp 720w" sizes="(max-width: 700px) 60vw, 260px" width="720" height="1280" alt="Housinn property detail page for a four bedroom duplex" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/housinn-4-360.avif 360w, assets/work/housinn-4-720.avif 720w" sizes="(max-width: 700px) 60vw, 260px" />
+              <img src="assets/work/housinn-4-720.webp" srcset="assets/work/housinn-4-360.webp 360w, assets/work/housinn-4-720.webp 720w" sizes="(max-width: 700px) 60vw, 260px" width="720" height="1280" alt="Housinn chat list with property owners and agents" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          </div>
+        </section>
+        <section class="case finelooks" id="finelooks" aria-labelledby="finelooks-title">
+          <div class="wrap">
+          <div class="case-text">
+            <h3 id="finelooks-title">Finelooks</h3>
+            <p class="lead">Hair, nails and beauty appointments, booked and paid for on a phone.</p>
+            <dl>
+              <dt>Problem</dt>
+              <dd>Clients needed one place to find a salon or barber, book a time and pay.</dd>
+              <dt>What it did</dt>
+              <dd>Clients browsed venues by category, booked a time, paid in the app and got a reminder before the appointment.</dd>
+            </dl>
+            <figure class="quote">
+              <blockquote>It was a pleasure working with Nicholas. His attention to detail and innovative thinking played a pivotal role in helping us meet the deadline for our app. Thanks to his contributions, we successfully developed the MVP within the intended time frame.</blockquote>
+              <figcaption>
+                <img src="assets/img/saed.webp" width="56" height="56" alt="" loading="lazy" />
+                <span><strong>Saed</strong>CEO, Finelooks</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="screens">
+            <picture>
+              <source type="image/avif" srcset="assets/work/finelooks-1.avif" />
+              <img src="assets/work/finelooks-1.webp" width="227" height="491" alt="Finelooks categories for men, hair, face, nails and body" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/finelooks-2.avif" />
+              <img src="assets/work/finelooks-2.webp" width="227" height="491" alt="Finelooks list of venues with ratings" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/finelooks-3.avif" />
+              <img src="assets/work/finelooks-3.webp" width="227" height="491" alt="Finelooks booking details with Apple Pay" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/finelooks-4.avif" />
+              <img src="assets/work/finelooks-4.webp" width="227" height="491" alt="Finelooks appointment reminder on a lock screen" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          </div>
+        </section>
+        <section class="case finefoods" id="finefoods" aria-labelledby="finefoods-title">
+          <div class="wrap">
+          <div class="case-text">
+            <h3 id="finefoods-title">FineFoods</h3>
+            <p class="lead">Surplus food sold instead of thrown away.</p>
+            <dl>
+              <dt>Problem</dt>
+              <dd>Food businesses needed a way to sell surplus stock before it went to waste.</dd>
+              <dt>What it did</dt>
+              <dd>Shops listed bags of surplus food, chose the days and hours for collection, tracked their orders and read customer ratings.</dd>
+            </dl>
+          </div>
+          <div class="screens">
+            <picture>
+              <source type="image/avif" srcset="assets/work/finefoods-1.avif" />
+              <img src="assets/work/finefoods-1.webp" width="135" height="294" alt="FineFoods store dashboard with bag orders" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/finefoods-2.avif" />
+              <img src="assets/work/finefoods-2.webp" width="135" height="294" alt="FineFoods welcome screen" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/finefoods-3.avif" />
+              <img src="assets/work/finefoods-3.webp" width="135" height="294" alt="FineFoods customer rating for a collected order" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/finefoods-4.avif" />
+              <img src="assets/work/finefoods-4.webp" width="135" height="294" alt="FineFoods weekly collection hours" loading="lazy" decoding="async" />
+            </picture>
+            <picture>
+              <source type="image/avif" srcset="assets/work/finefoods-5.avif" />
+              <img src="assets/work/finefoods-5.webp" width="135" height="294" alt="FineFoods store search during sign-up" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          </div>
+        </section>
+      </div>
+      <section class="more" aria-labelledby="more-title">
+        <div class="wrap">
+          <h2 id="more-title">More work</h2>
+          <article class="pensoft">
+            <h3>Insurance mobile platform, Pensoft</h3>
+            <div>
+              <p class="lead">
+                A major insurance provider ran on a monolithic .NET system with no mobile interface, so agents relied on
+                manual and paper-based work. A Flutter app and newly architected REST APIs brought policy management,
+                claims tracking and agent dashboards to the phone.
+              </p>
+              <ul>
+                <li>Clean Architecture with domain-driven layers, for testability</li>
+                <li>OAuth2 and JWT, with biometric re-authentication</li>
+                <li>.NET backend split into versioned API modules</li>
+                <li>Offline-first data sync for field agents with poor connectivity</li>
+              </ul>
+              <p class="stack">Flutter, .NET, SQL Server, OAuth2, JWT, biometrics</p>
             </div>
-            <div class="edu-cards">
-              <div class="edu-card card reveal">
-                <div class="edu-icon">
-                  <i class="fa-solid fa-graduation-cap"></i>
-                </div>
-                <div>
-                  <h4>University of Nairobi</h4>
-                  <p>BSc. Computer Science</p>
-                  <span>2014 – 2018</span>
-                </div>
-              </div>
-              <div class="edu-card card reveal">
-                <div class="edu-icon"><i class="fa-brands fa-google"></i></div>
-                <div>
-                  <h4>Google Africa Developer Scholarship</h4>
-                  <p>Flutter Development Track</p>
-                  <span>2020 – 2021</span>
-                </div>
-              </div>
-              <div class="edu-card card reveal">
-                <div class="edu-icon">
-                  <i class="fa-solid fa-certificate"></i>
-                </div>
-                <div>
-                  <h4>Udacity</h4>
-                  <p>Android Developer Nanodegree</p>
-                  <span>2019 – 2020</span>
-                </div>
-              </div>
-            </div>
+          </article>
+          <div class="pair">
+            <article>
+              <h3>Mini Sports</h3>
+              <p>
+                A multi-game mobile platform with real-time leaderboards and state that follows the player between
+                devices. Built with modular mini-games, custom game-loop rendering and Firestore sync.
+              </p>
+              <p class="stack">Flutter, Dart, Firebase, Firestore</p>
+            <figure class="quote">
+              <blockquote>Worked with Nicholas on my Sports games app and honestly had a great experience. Super easy to communicate with, clearly knows his stuff when it comes to Flutter, and always delivered on time. Definitely recommend him if you're looking for someone solid to build your app.</blockquote>
+              <figcaption>
+                <img src="assets/img/yehya.webp" width="56" height="56" alt="" loading="lazy" />
+                <span><strong>Yehya Barakat</strong>Owner, Mini-Sports App</span>
+              </figcaption>
+            </figure>
+            </article>
+            <article>
+              <h3>Tailor marketplace</h3>
+              <p>
+                Tailors had no digital way to show their portfolios, manage orders or coordinate with customers. This
+                two-sided marketplace pairs them with customers, with custom measurement flows, order tracking and
+                in-app messaging.
+              </p>
+              <p class="stack">Flutter, Kotlin, Firebase, Clean Architecture</p>
+            </article>
           </div>
         </div>
       </section>
-
-      <!-- ── PROJECTS ───────────────────────────────────── -->
-      <section id="projects" class="section">
-        <div class="section-container">
-          <div class="section-label">Projects</div>
-          <h2 class="section-title">
-            Things I've <span class="gradient-text">built</span>
-          </h2>
-          <p class="section-desc">
-            A selection of production systems — from fintech mobile apps to
-            enterprise modernization work.
-          </p>
-
-          <div class="projects-grid">
-            <!-- Pensoft Insurance Platform -->
-            <div class="project-card card reveal featured">
-              <div class="project-card-header">
-                <div class="project-icon">
-                  <i class="fa-solid fa-shield-halved"></i>
-                </div>
-                <div class="project-links">
-                  <span class="project-badge">Enterprise · Pensoft</span>
-                </div>
-              </div>
-              <h3>Insurance Mobile Platform</h3>
-              <p class="project-problem">
-                <strong>Problem:</strong> A major insurance provider ran on a
-                monolithic .NET system with no mobile interface, requiring
-                manual agent workflows and paper-based processes.
-              </p>
-              <p class="project-solution">
-                <strong>Solution:</strong> Designed and built a Flutter mobile
-                application backed by newly architected REST APIs, enabling
-                digital policy management, claims tracking, and agent
-                dashboards.
-              </p>
-              <div class="project-arch">
-                <span class="arch-label">Key decisions</span>
-                <ul>
-                  <li>
-                    Clean Architecture with domain-driven layers for testability
-                  </li>
-                  <li>OAuth2 + JWT with biometric re-authentication</li>
-                  <li>.NET backend decomposed into versioned API modules</li>
-                  <li>
-                    Offline-first data sync for low-connectivity field agents
-                  </li>
-                </ul>
-              </div>
-              <div class="project-tech">
-                <span class="tech-tag">Flutter</span>
-                <span class="tech-tag">.NET</span>
-                <span class="tech-tag">SQL Server</span>
-                <span class="tech-tag">OAuth2</span>
-                <span class="tech-tag">JWT</span>
-                <span class="tech-tag">Biometrics</span>
-              </div>
-            </div>
-
-            <!-- SternPay -->
-            <div class="project-card card reveal">
-              <div class="project-card-header">
-                <div class="project-icon">
-                  <i class="fa-solid fa-money-bill-transfer"></i>
-                </div>
-                <div class="project-links">
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.sternpay.app"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Google Play"
-                    ><i class="fa-brands fa-google-play"></i
-                  ></a>
-                  <a
-                    href="https://apps.apple.com/us/app/sternpay/id6621276086"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="App Store"
-                    ><i class="fa-brands fa-apple"></i
-                  ></a>
-                </div>
-              </div>
-              <h3>SternPay — Fintech App</h3>
-              <p class="project-problem">
-                <strong>Problem:</strong> Users needed a fast, secure way to
-                manage digital payments and transfers across multiple
-                currencies.
-              </p>
-              <p class="project-solution">
-                <strong>Solution:</strong> Cross-platform fintech application
-                with real-time transaction processing, KYC verification flow,
-                and encrypted local storage.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Flutter</span>
-                <span class="tech-tag">Dart</span>
-                <span class="tech-tag">REST APIs</span>
-                <span class="tech-tag">Clean Architecture</span>
-              </div>
-            </div>
-
-            <!-- Mini Sports -->
-            <div class="project-card card reveal">
-              <div class="project-card-header">
-                <div class="project-icon">
-                  <i class="fa-solid fa-gamepad"></i>
-                </div>
-                <div class="project-links">
-                  <a
-                    href="https://testflight.apple.com/join/gRXE9a5M"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="TestFlight"
-                    ><i class="fa-brands fa-apple"></i
-                  ></a>
-                </div>
-              </div>
-              <h3>Mini Sports — Game Platform</h3>
-              <p class="project-problem">
-                <strong>Problem:</strong> Client wanted a multi-game mobile
-                platform with real-time leaderboards and cross-device state
-                persistence.
-              </p>
-              <p class="project-solution">
-                <strong>Solution:</strong> Built a Flutter game app with modular
-                mini-game architecture, Firebase Firestore for real-time sync,
-                and custom game-loop rendering.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Flutter</span>
-                <span class="tech-tag">Firebase</span>
-                <span class="tech-tag">Dart</span>
-                <span class="tech-tag">Firestore</span>
-              </div>
-            </div>
-
-            <!-- School Materials Platform -->
-            <div class="project-card card reveal">
-              <div class="project-card-header">
-                <div class="project-icon">
-                  <i class="fa-solid fa-book-open"></i>
-                </div>
-                <div class="project-links"></div>
-              </div>
-              <h3>School Materials Platform</h3>
-              <p class="project-problem">
-                <strong>Problem:</strong> Students and teachers lacked a
-                centralized, mobile-friendly platform to share and access
-                curriculum content.
-              </p>
-              <p class="project-solution">
-                <strong>Solution:</strong> Built a mobile app and backend API
-                for uploading, organizing, and searching educational materials
-                with role-based access for teachers and students.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Flutter</span>
-                <span class="tech-tag">REST APIs</span>
-                <span class="tech-tag">Firebase Storage</span>
-                <span class="tech-tag">MVVM</span>
-              </div>
-            </div>
-
-            <!-- Tailor Marketplace -->
-            <div class="project-card card reveal">
-              <div class="project-card-header">
-                <div class="project-icon">
-                  <i class="fa-solid fa-scissors"></i>
-                </div>
-                <div class="project-links"></div>
-              </div>
-              <h3>Tailor Marketplace App</h3>
-              <p class="project-problem">
-                <strong>Problem:</strong> Tailors had no digital channel to
-                showcase portfolios, manage orders, and coordinate with
-                customers.
-              </p>
-              <p class="project-solution">
-                <strong>Solution:</strong> Two-sided marketplace app pairing
-                customers with tailors, featuring custom measurement flows,
-                order tracking, and in-app messaging.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Flutter</span>
-                <span class="tech-tag">Kotlin</span>
-                <span class="tech-tag">Firebase</span>
-                <span class="tech-tag">Clean Architecture</span>
-              </div>
-            </div>
-
-            <!-- Housinn -->
-            <div class="project-card card reveal">
-              <div class="project-card-header">
-                <div class="project-icon">
-                  <i class="fa-solid fa-house"></i>
-                </div>
-                <div class="project-links">
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.burune.housinn"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Google Play"
-                    ><i class="fa-brands fa-google-play"></i
-                  ></a>
-                </div>
-              </div>
-              <h3>Housinn — Real Estate App</h3>
-              <p class="project-problem">
-                <strong>Problem:</strong> Property seekers in East Africa lacked
-                a curated, mobile-native discovery platform for rentals and
-                sales.
-              </p>
-              <p class="project-solution">
-                <strong>Solution:</strong> Flutter real estate app with
-                map-based search, advanced filters, property listing management,
-                and agent contact flows.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Flutter</span>
-                <span class="tech-tag">Firebase</span>
-                <span class="tech-tag">Google Maps</span>
-                <span class="tech-tag">Dart</span>
-              </div>
-            </div>
+      <section class="experience" id="experience" aria-labelledby="exp-title">
+        <div class="wrap">
+          <h2 id="exp-title">Experience</h2>
+          <article class="job">
+            <header>
+              <h3>Software Engineer</h3>
+              <p>Pensoft Systems Limited<br />Current</p>
+            </header>
+            <ul>
+              <li>Build and maintain Flutter apps for insurance and fintech platforms, serving enterprise clients across East Africa.</li>
+              <li>Design and implement the REST APIs behind them, with JWT and OAuth2 authentication and role-based access control.</li>
+              <li>Modernize legacy .NET banking and insurance systems, moving monolithic services to modular, API-driven architectures.</li>
+              <li>Integrate systems with AI tooling through MCP-compatible architectures, for context-aware automation in enterprise workflows.</li>
+              <li>Implement biometric authentication, certificate pinning and secure local storage on iOS and Android.</li>
+              <li>Lead CI/CD setup for app delivery to the App Store and Google Play.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <header>
+              <h3>Freelance Mobile Engineer</h3>
+              <p>Independent clients<br />2018 to present</p>
+            </header>
+            <ul>
+              <li>Delivered 10+ production cross-platform apps across fintech, real estate, beauty and gaming.</li>
+              <li>Led delivery end to end: requirements, architecture, implementation, deployment and post-launch support.</li>
+              <li>Built SternPay, Housinn, Finelooks, FineFoods and Mini Sports.</li>
+            </ul>
+          </article>
+          <div class="edu">
+            <h3>Education</h3>
+            <ul>
+              <li><strong>BSc Computer Science</strong>University of Nairobi<br />2014 to 2018</li>
+              <li><strong>Android Developer Nanodegree</strong>Udacity<br />2019 to 2020</li>
+              <li><strong>Flutter Development Track</strong>Google Africa Developer Scholarship<br />2020 to 2021</li>
+            </ul>
           </div>
+          <figure class="quote">
+              <blockquote>Nicholas has great sense of attention to detail and great clarity of thought. He takes up everything he does very seriously with no half measures. He has very sound technical knowledge and is great in leading large teams.</blockquote>
+              <figcaption>
+                <img src="assets/img/rahul.webp" width="56" height="56" alt="" loading="lazy" />
+                <span><strong>Rahul Nathan</strong>The Tann Mann Foundation</span>
+              </figcaption>
+            </figure>
         </div>
       </section>
-
-      <!-- ── SKILLS ─────────────────────────────────────── -->
-      <section id="skills" class="section section-alt">
-        <div class="section-container">
-          <div class="section-label">Skills</div>
-          <h2 class="section-title">
-            Technical <span class="gradient-text">toolkit</span>
-          </h2>
-          <p class="section-desc">
-            Grouped by domain. Production-validated across real enterprise and
-            consumer systems.
-          </p>
-
-          <div class="skills-grid">
-            <div class="skill-group card reveal">
-              <div class="skill-group-header">
-                <i class="fa-solid fa-mobile-screen skill-group-icon"></i>
-                <h3>Mobile Development</h3>
-              </div>
-              <div class="skill-pills">
-                <span class="skill-pill">Flutter</span>
-                <span class="skill-pill">Dart</span>
-                <span class="skill-pill">Kotlin</span>
-                <span class="skill-pill">Android SDK</span>
-                <span class="skill-pill">iOS (via Flutter)</span>
-                <span class="skill-pill">Biometrics</span>
-                <span class="skill-pill">Mobile Security</span>
-                <span class="skill-pill">Push Notifications</span>
-              </div>
-            </div>
-
-            <div class="skill-group card reveal">
-              <div class="skill-group-header">
-                <i class="fa-solid fa-server skill-group-icon"></i>
-                <h3>Backend Systems</h3>
-              </div>
-              <div class="skill-pills">
-                <span class="skill-pill">.NET</span>
-                <span class="skill-pill">REST APIs</span>
-                <span class="skill-pill">SQL Server</span>
-                <span class="skill-pill">OAuth2</span>
-                <span class="skill-pill">JWT</span>
-                <span class="skill-pill">Firebase</span>
-                <span class="skill-pill">Node.js</span>
-              </div>
-            </div>
-
-            <div class="skill-group card reveal">
-              <div class="skill-group-header">
-                <i class="fa-solid fa-layer-group skill-group-icon"></i>
-                <h3>Architecture</h3>
-              </div>
-              <div class="skill-pills">
-                <span class="skill-pill">Clean Architecture</span>
-                <span class="skill-pill">MVVM</span>
-                <span class="skill-pill">Microservices</span>
-                <span class="skill-pill">API-first Design</span>
-                <span class="skill-pill">System Integration</span>
-                <span class="skill-pill">MCP Architecture</span>
-                <span class="skill-pill">Domain-Driven Design</span>
-              </div>
-            </div>
-
-            <div class="skill-group card reveal">
-              <div class="skill-group-header">
-                <i class="fa-solid fa-gears skill-group-icon"></i>
-                <h3>DevOps &amp; Delivery</h3>
-              </div>
-              <div class="skill-pills">
-                <span class="skill-pill">CI/CD</span>
-                <span class="skill-pill">App Store Deployment</span>
-                <span class="skill-pill">Google Play Deployment</span>
-                <span class="skill-pill">Git</span>
-                <span class="skill-pill">GitHub Actions</span>
-                <span class="skill-pill">Unit Testing</span>
-                <span class="skill-pill">Figma</span>
-              </div>
-            </div>
-          </div>
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <div class="wrap">
+          <h2 id="skills-title">Skills</h2>
+          <dl>
+            <div><dt>Mobile</dt><dd>Flutter, Dart, Kotlin, Android SDK, iOS via Flutter, biometrics, mobile security, push notifications</dd></div>
+            <div><dt>Backend</dt><dd>.NET, REST APIs, SQL Server, OAuth2, JWT, Firebase, Node.js</dd></div>
+            <div><dt>Architecture</dt><dd>Clean Architecture, MVVM, microservices, API-first design, domain-driven design, system integration, MCP</dd></div>
+            <div><dt>Delivery</dt><dd>CI/CD, GitHub Actions, App Store and Google Play deployment, Git, unit testing, Figma</dd></div>
+          </dl>
         </div>
       </section>
-
-      <!-- ── GITHUB ──────────────────────────────────────── -->
-      <section id="opensource" class="section">
-        <div class="section-container">
-          <div class="github-cta card reveal">
-            <div class="github-cta-icon">
-              <i class="fa-brands fa-github"></i>
-            </div>
-            <div class="github-cta-text">
-              <h2>Explore my work on GitHub</h2>
-              <p>
-                Browse repositories covering Flutter apps, backend utilities,
-                and open source experiments. Most of my production work is
-                private, but my public repos reflect how I think about code
-                structure, clean architecture, and system design.
-              </p>
-            </div>
-            <a
-              href="https://github.com/Crucialjun"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-primary"
-            >
-              <i class="fa-brands fa-github"></i> View GitHub Profile
-            </a>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <div>
+            <h2 id="contact-title">Get in touch</h2>
+            <p class="lead"><strong>Hiring?</strong> I'm open to senior engineering roles.</p>
+            <p class="lead"><strong>Have a project?</strong> I take on app builds and consulting, from requirements to release.</p>
+            <ul class="links">
+              <li><a href="mailto:nich.otieno@gmail.com">nich.otieno@gmail.com</a></li>
+              <li><a href="https://wa.me/254726575615" target="_blank" rel="noopener">WhatsApp +254 726 575 615</a></li>
+              <li><a href="https://www.linkedin.com/in/nich-otieno/" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="https://github.com/Crucialjun" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://stackoverflow.com/users/8720836/crucialjun" target="_blank" rel="noopener">Stack Overflow</a></li>
+            </ul>
           </div>
-        </div>
-      </section>
-
-      <!-- ── TESTIMONIALS ───────────────────────────────── -->
-      <section id="testimonials" class="section section-alt">
-        <div class="section-container">
-          <div class="section-label">Testimonials</div>
-          <h2 class="section-title">
-            What clients <span class="gradient-text">say</span>
-          </h2>
-          <div class="testimonials-grid">
-            <div class="testimonial-card card reveal">
-              <div class="testimonial-quote">
-                <i class="fa-solid fa-quote-left"></i>
-              </div>
-              <p>
-                "Worked with Nicholas on my Sports games app and honestly had a
-                great experience. Super easy to communicate with, clearly knows
-                his stuff when it comes to Flutter, and always delivered on
-                time. Definitely recommend him if you're looking for someone
-                solid to build your app."
-              </p>
-              <div class="testimonial-author">
-                <img src="assets/yehya.jpg" alt="Yehya Barakat" />
-                <div>
-                  <strong>Yehya Barakat</strong>
-                  <span>Mini-Sports App — Owner</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="testimonial-card card reveal">
-              <div class="testimonial-quote">
-                <i class="fa-solid fa-quote-left"></i>
-              </div>
-              <p>
-                "Nicholas has great sense of attention to detail and great
-                clarity of thought. He takes up everything he does very
-                seriously with no half measures. He has very sound technical
-                knowledge and is great in leading large teams."
-              </p>
-              <div class="testimonial-author">
-                <img src="assets/rahul.jpg" alt="Rahul Nathan" />
-                <div>
-                  <strong>Rahul Nathan</strong>
-                  <span>The Tann Mann Foundation</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="testimonial-card card reveal">
-              <div class="testimonial-quote">
-                <i class="fa-solid fa-quote-left"></i>
-              </div>
-              <p>
-                "Nicholas has been an exceptional asset to the Housinn project.
-                His attention to detail, strong problem-solving skills, and
-                commitment to delivering quality work played a key role in
-                bringing the Housinn app to life. I would recommend."
-              </p>
-              <div class="testimonial-author">
-                <img src="assets/colloid.jpg" alt="Colloid" />
-                <div>
-                  <strong>Colloid</strong>
-                  <span>Housinn — Founder</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="testimonial-card card reveal">
-              <div class="testimonial-quote">
-                <i class="fa-solid fa-quote-left"></i>
-              </div>
-              <p>
-                "It was a pleasure working with Nicholas. His attention to
-                detail and innovative thinking played a pivotal role in helping
-                us meet the deadline for our app. Thanks to his contributions,
-                we successfully developed the MVP within the intended time
-                frame."
-              </p>
-              <div class="testimonial-author">
-                <img src="assets/saed.jpg" alt="Saed" />
-                <div>
-                  <strong>Saed</strong>
-                  <span>Finelooks — CEO</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ── CONTACT ─────────────────────────────────────── -->
-      <section id="contact" class="section">
-        <div class="section-container">
-          <div class="section-label">Contact</div>
-          <h2 class="section-title">
-            Let's <span class="gradient-text">work together</span>
-          </h2>
-          <p class="section-desc">
-            Open to senior engineering roles, consulting engagements, and
-            interesting technical problems.
-          </p>
-          <div class="contact-grid">
-            <div class="contact-info">
-              <a
-                href="mailto:nich.otieno@gmail.com"
-                class="contact-link card reveal"
-              >
-                <i class="fa-solid fa-envelope contact-link-icon"></i>
-                <div>
-                  <span class="contact-link-label">Email</span>
-                  <span class="contact-link-value">nich.otieno@gmail.com</span>
-                </div>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/nich-otieno/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-link card reveal"
-              >
-                <i class="fa-brands fa-linkedin contact-link-icon"></i>
-                <div>
-                  <span class="contact-link-label">LinkedIn</span>
-                  <span class="contact-link-value">nicholas-otieno</span>
-                </div>
-              </a>
-              <a
-                href="https://github.com/Crucialjun"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-link card reveal"
-              >
-                <i class="fa-brands fa-github contact-link-icon"></i>
-                <div>
-                  <span class="contact-link-label">GitHub</span>
-                  <span class="contact-link-value">Crucialjun</span>
-                </div>
-              </a>
-              <a
-                href="https://wa.me/254726575615"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-link card reveal"
-              >
-                <i class="fa-brands fa-whatsapp contact-link-icon"></i>
-                <div>
-                  <span class="contact-link-label">WhatsApp</span>
-                  <span class="contact-link-value">+254 726 575 615</span>
-                </div>
-              </a>
-            </div>
-            <form
-              class="contact-form card reveal"
-              action="https://formspree.io/f/mzdjgwlo"
-              method="POST"
-            >
-              <div class="form-group">
-                <label for="name">Name</label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder="Your name"
-                  required
-                  autocomplete="name"
-                />
-              </div>
-              <div class="form-group">
-                <label for="email">Email</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="your@email.com"
-                  required
-                  autocomplete="email"
-                />
-              </div>
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  placeholder="Tell me about your project or opportunity..."
-                  required
-                ></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary btn-full">
-                Send Message
-              </button>
-            </form>
-          </div>
+          <form id="contact-form" action="https://formspree.io/f/mzdjgwlo" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button class="button solid" type="submit">Send message</button>
+            <p id="form-status" role="status"></p>
+          </form>
         </div>
       </section>
     </main>
-
-    <!-- Footer -->
     <footer>
-      <div class="footer-container">
-        <span class="nav-logo"
-          ><span class="logo-bracket">&lt;</span>Nicholas<span
-            class="logo-bracket"
-            >/&gt;</span
-          ></span
-        >
-        <p>Designed &amp; built by Nicholas Otieno &mdash; 2025</p>
-        <div class="footer-links">
-          <a
-            href="https://github.com/Crucialjun"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            ><i class="fa-brands fa-github"></i
-          ></a>
-          <a
-            href="https://www.linkedin.com/in/nich-otieno/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            ><i class="fa-brands fa-linkedin"></i
-          ></a>
-          <a href="mailto:nich.otieno@gmail.com" aria-label="Email"
-            ><i class="fa-solid fa-envelope"></i
-          ></a>
-        </div>
-      </div>
+      <div class="wrap"><p>Nicholas Otieno, 2026</p><a href="#top">Back to top</a></div>
     </footer>
-
-    <script src="js/scripts.js"></script>
+    <script src="js/scripts.js" defer></script>
   </body>
 </html>

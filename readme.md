@@ -1,26 +1,23 @@
-# Portfolio Project
+# crucialjun.github.io
 
-Welcome to the Portfolio Project! This repository contains the codebase for a personal portfolio website designed to showcase projects, skills, and achievements.
+Portfolio of Nicholas Otieno, full stack software engineer. Live at <https://crucialjun.github.io/>.
 
-## Features
+Plain HTML, CSS and JavaScript, served by GitHub Pages. There is no build step.
 
--   **Responsive Design**: Optimized for both desktop and mobile devices.
--   **Project Showcase**: Highlight key projects with descriptions, images, and links.
--   **About Section**: Share personal details, skills, and professional background.
--   **Contact Form**: Allow visitors to get in touch directly through the website.
+## Run locally
 
-## Technologies Used
+```bash
+git clone https://github.com/Crucialjun/crucialjun.github.io.git
+cd crucialjun.github.io
+python3 -m http.server 8000
+```
 
--   **Frontend**: HTML, CSS,
--   **Deployment**: Hosted on github with on this link "https://crucialjun.github.io/"
+Then open <http://localhost:8000>.
 
-## Getting Started
+## Layout
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/your-username/portfolio.git
-    ```
-2. Navigate to the project directory:
-    ```bash
-    cd portfolio
-    ```
+- `index.html`: all page content
+- `css/styles.css`: styles. Each app's band colours are set in its own class, such as `.sternpay`
+- `js/scripts.js`: theme toggle, current nav link and contact form
+- `assets/work/`: app screens in AVIF and WebP
+- `assets/fonts/`: Archivo, under the SIL Open Font License
